@@ -190,6 +190,6 @@ If you want, I can now help you:
 - Write a strong GitHub repo description
 - Prepare submission message
 - Prepare interview explanation
-- Make it look more ìproduction-gradeî
+- Make it look more ‚Äúproduction-grade‚Äù
 
 Your move ??
